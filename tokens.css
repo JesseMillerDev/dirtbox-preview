@@ -1,0 +1,57 @@
+/* Hallmark · macrostructure: Photographic · tone: racing · anchor hue: amber
+ * Sport · Good Game Guys · Russo One and Chakra Petch from Dirtbox Racing */
+@font-face {
+  font-family: "Russo One";
+  src: url("assets/RussoOne-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("assets/ChakraPetch-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --color-paper: oklch(17.5% .015 260);
+  --color-bar: oklch(14.8% .014 260);
+  --color-panel: oklch(22% .018 260);
+  --color-line: oklch(32% .017 255);
+  --color-border: oklch(69% .016 255);
+  --color-ink: oklch(98% .008 87);
+  --color-body: oklch(88% .012 258);
+  --color-muted: oklch(77% .015 258);
+  --color-accent: oklch(81% .174 73);
+  --color-light: oklch(88% .166 87);
+  --color-speed: oklch(72% .185 52);
+  --color-edge: oklch(51% .152 48);
+  --color-shadow: oklch(9% .018 260 / .9);
+  --color-shade: oklch(10% .02 257 / .74);
+  --color-tint: oklch(11% .03 260 / .34);
+  --color-glass: oklch(12% .02 260 / .86);
+  --color-checks: oklch(86% .02 252 / .13);
+  --color-focus: var(--color-light);
+  --font-display: "Russo One", Impact, sans-serif;
+  --font-body: "Chakra Petch", Arial, sans-serif;
+  --text-sm: .9375rem;
+  --text-md: 1.125rem;
+  --text-lg: clamp(1.125rem, 1.5vw, 1.5rem);
+  --text-title: clamp(1.75rem, 3vw, 3rem);
+  --text-display: clamp(2.2rem, 5vw, 4rem);
+  --space-xs: .25rem;
+  --space-sm: .5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-section: clamp(3.5rem, 6vw, 7rem);
+  --gutter: 5vw;
+  --rule: 1px;
+  --radius: 3px;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-in: cubic-bezier(.7, 0, .84, 0);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --dur-short: 120ms;
+  --dur-long: 240ms;
+  --layer-content: 1;
+  --layer-top: 2;
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0c1017">
+  <title>Dirtbox Racing | Good Game Guys</title>
+  <meta name="description" content="A top-down dirt racer coming to Android. Watch the trailer, compare six trucks and see the tracks in Dirtbox Racing.">
+  <link rel="canonical" href="https://goodgameguys.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Good Game Guys">
+  <meta property="og:title" content="Dirtbox Racing | Good Game Guys">
+  <meta property="og:description" content="A top-down dirt racer coming to Android. Watch the trailer, compare six trucks and see the tracks in Dirtbox Racing.">
+  <meta property="og:url" content="https://goodgameguys.com/">
+  <meta property="og:image" content="https://goodgameguys.com/assets/sandbug.webp">
+  <meta property="og:image:alt" content="The orange Sandbug kicking up dirt in a floodlit stadium.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="Good Game Guys home">
+        <img src="assets/guys.png" alt="" width="252" height="140">
+        <span>Good Game Guys</span>
+      </a>
+      <button class="menu icon" hidden aria-label="Menu" aria-expanded="false" aria-controls="navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#game">The game</a>
+        <a href="#garage">Garage</a>
+        <a href="#gameplay">Gameplay</a>
+        <a class="support" href="support.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14v-2a9 9 0 1 1 18 0v4q0 5-6 5h-2"/><path d="M3 12h4v6H5a2 2 0 0 1-2-2zm18 0h-4v6h2a2 2 0 0 0 2-2z"/></svg>
+          Support
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+  <section id="game" class="hero" aria-label="Dirtbox Racing">
+    <img class="stadium" src="assets/sandbug.webp" alt="" fetchpriority="high" width="1881" height="836">
+    <svg xmlns="http://www.w3.org/2000/svg" class="edge" aria-hidden="true" width="1600" height="100" viewBox="0 0 1600 100" preserveAspectRatio="none">
+  <filter id="dirt" x="-10%" y="-40%" width="120%" height="200%">
+    <feTurbulence type="fractalNoise" baseFrequency=".043 .21" numOctaves="4" result="dust"/>
+    <feDisplacementMap in="SourceGraphic" in2="dust" scale="68" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <g filter="url(#dirt)">
+    <path d="M-40 33 250 45 145 33 620 57 490 45 980 61 1430 40 1320 39 1640 16V130H-40Z"/>
+    <path d="m-20 17 391 23-383-13zm490 22 271 13-236-8zm675 9 467-42v11z"/>
+  </g>
+  <path d="M0 82h1600v18H0z"/>
+</svg>
+
+    <div class="wrap">
+      <div class="poster">
+        <h1><img src="assets/logo.png" alt="Dirtbox Racing" width="720" height="215"></h1>
+        <p class="slogan">Six trucks. Three laps. <em>No brakes.</em></p>
+        <a class="action trailer" href="assets/teaser.mp4">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3q0-2 2-1l15 9q2 1 0 2L7 22q-2 1-2-1Z"/></svg>
+          Watch trailer
+        </a>
+        <p class="release">
+          <svg viewBox="0 0 28 18" aria-hidden="true"><path d="m7 6-3-5m17 5 3-5" stroke-linecap="round"/><path fill-rule="evenodd" d="M.5 17a13.5 13.5 0 0 1 27 0ZM7 12a1.3 1.3 0 1 0 2.6 0 1.3 1.3 0 1 0-2.6 0Zm11.4 0a1.3 1.3 0 1 0 2.6 0 1.3 1.3 0 1 0-2.6 0Z"/></svg>
+          Coming soon to Android
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="garage" class="wrap" aria-labelledby="garage-title">
+    <h2 id="garage-title" class="heading">Pick your ride</h2>
+    <div class="lineup"><a class="truck" href="assets/truck-1.webp" data-title="Sandbug" data-note="Take the inside line through tight bends. Deep mud will slow this lightweight buggy down." data-stats="5,6,5,5,5">
+      <img src="assets/truck-1.webp" width="768" height="1376" alt="" loading="lazy">
+      <span>Sandbug</span>
+    </a>
+    <a class="truck" href="assets/truck-2.webp" data-title="Baja Runner" data-note="Carry speed over ramps and down the straights. Swing wide to dodge the mud pits." data-stats="7,5,3,7,4">
+      <img src="assets/truck-2.webp" width="768" height="1376" alt="" loading="lazy">
+      <span>Baja Runner</span>
+    </a>
+    <a class="truck" href="assets/truck-3.webp" data-title="Swamp Hog" data-note="Cut straight through mud and water. Allow a little extra room to get up to speed before a jump." data-stats="4,5,9,5,3">
+      <img src="assets/truck-3.webp" width="768" height="1376" alt="" loading="lazy">
+      <span>Swamp Hog</span>
+    </a>
+    <a class="truck" href="assets/truck-4.webp" data-title="Crusher" data-note="Land big jumps and hold your ground in a crowd. Start turning early on tight corners." data-stats="5,3,7,8,4">
+      <img src="assets/truck-4.webp" width="768" height="1376" alt="" loading="lazy">
+      <span>Crusher</span>
+    </a>
+    <a class="truck" href="assets/truck-5.webp" data-title="Apex" data-note="Get back up to speed fast after a hairpin. Keep those tires on dry ground." data-stats="6,8,4,4,5">
+      <img src="assets/truck-5.webp" width="768" height="1376" alt="" loading="lazy">
+      <span>Apex</span>
+    </a>
+    <a class="truck" href="assets/truck-6.webp" data-title="Nitrox" data-note="Save your boost for a clear straight. Line up jumps carefully to keep the landing smooth." data-stats="7,5,3,4,8">
+      <img src="assets/truck-6.webp" width="768" height="1376" alt="" loading="lazy">
+      <span>Nitrox</span>
+    </a></div>
+  </section>
+
+  <section id="gameplay" class="wrap" aria-labelledby="gameplay-title">
+    <div class="intro">
+      <h2 id="gameplay-title" class="heading">Gameplay</h2>
+      <p>You can see the whole track from above. Your truck handles the gas. You pick a line through the mud, aim for the jump and hit the nitro.</p>
+      <p>Take on five bots in Casual, climb the Ranked divisions or race for a Cup. On Daily Track, everyone gets the same truck and course. Chase your ghost to beat your best time.</p>
+      <a class="text-link" href="assets/01-swamp-run.webp" data-browse>View screenshots <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="captures"><a href="assets/01-swamp-run.webp" data-title="Swamp Run" data-note="Steer through the pack on a dirt circuit with water crossings, bridges and boost pads.">
+      <img src="assets/01-swamp-run.webp" width="810" height="1440" alt="Swamp Run screenshot" loading="lazy">
+    </a>
+    <a href="assets/04-daily-track.webp" data-title="Daily Track" data-note="One course and one truck for the whole world. Set your time before midnight UTC.">
+      <img src="assets/04-daily-track.webp" width="810" height="1440" alt="Daily Track screenshot" loading="lazy">
+    </a>
+    <a href="assets/02-garage.webp" data-title="Garage" data-note="Put your race winnings into tires, shocks, nitro, turbo or engine upgrades.">
+      <img src="assets/02-garage.webp" width="810" height="1440" alt="Garage screenshot" loading="lazy">
+    </a>
+    <a href="assets/03-copperhead.webp" data-title="Copperhead Gulch" data-note="Time your boost for the long straights in the desert." hidden>
+      <img src="assets/03-copperhead.webp" width="810" height="1440" alt="Copperhead Gulch screenshot" loading="lazy">
+    </a>
+    <a href="assets/05-ghost.webp" data-title="Ghost replay" data-note="Follow the ghost of your best run to find a faster line." hidden>
+      <img src="assets/05-ghost.webp" width="810" height="1440" alt="Ghost replay screenshot" loading="lazy">
+    </a>
+    <a href="assets/08-cups.webp" data-title="Cups" data-note="Enter a scheduled tournament and race through the bracket for a trophy." hidden>
+      <img src="assets/08-cups.webp" width="810" height="1440" alt="Cups screenshot" loading="lazy">
+    </a></div>
+  </section>
+</main>
+
+<dialog id="film" aria-label="Dirtbox Racing trailer">
+  <button class="icon close" aria-label="Close trailer"></button>
+  <video controls playsinline preload="none" aria-label="Two trucks race to a photo finish on Swamp Run. The gap is 0.033 seconds."></video>
+  <p class="video-error" hidden>Unable to play the trailer here. <a href="assets/teaser.mp4">Open the video file</a></p>
+</dialog>
+<dialog id="viewer" aria-label="Gallery">
+  <button class="icon close" aria-label="Close gallery"></button>
+  <div class="slide" aria-live="polite">
+    <img alt="">
+    <div class="info">
+      <h3></h3>
+      <p></p>
+      <dl aria-label="Starting stats"></dl>
+    </div>
+  </div>
+  <div class="controls">
+    <button class="icon prev" aria-label="Previous"></button>
+    <span></span>
+    <button class="icon next" aria-label="Next"></button>
+  </div>
+</dialog>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 Good Game Guys</span>
+      <nav aria-label="Player help">
+        <a href="support.html">Player support</a>
+        <a href="privacy/index.html">Privacy policy</a>
+        <a href="privacy/delete-account.html">Delete account</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
